@@ -2,6 +2,13 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
+<!-- Google tag (Analytics) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PVW5FR3X"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Nitarle Guedes · Advocacia em Manaus</title>
 <meta property="og:title" content="Nitarle Guedes · Advogada em Manaus">
@@ -635,6 +642,7 @@ function send(nome,w){
   const lead={nome,whatsapp:w,tipo:D.tipo,perfil:D.perfil,orgao:org,relato:rel,pagina:location.href.slice(0,300),utm:{utm_source:g('utm_source'),utm_medium:g('utm_medium'),utm_campaign:g('utm_campaign'),utm_content:g('utm_content'),utm_term:g('utm_term'),fbclid:g('fbclid'),gclid:g('gclid'),referrer:document.referrer||'',landing:location.href.slice(0,500)}};
   try{if(CAPTA_URL)navigator.sendBeacon?navigator.sendBeacon(CAPTA_URL,new Blob([JSON.stringify(lead)],{type:'application/json'})):fetch(CAPTA_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(lead),keepalive:true})}catch(e){}
   try{window.fbq&&fbq('track','Lead',{content_name:D.tipo})}catch(e){}
+  try{window.gtag&&gtag('event','generate_lead',{lead_source:'formulario_site',situacao:D.tipo})}catch(e){}
   try{window.gtag&&gtag('event','generate_lead',{tipo:D.tipo})}catch(e){}
   go(5);window.open(waLink,'_blank')||(location.href=waLink)}
 document.getElementById('reopen').onclick=e=>{e.preventDefault();if(waLink)window.open(waLink,'_blank')};
