@@ -1,0 +1,32 @@
+[
+ {
+  "slug": "progressao-funcional-professor",
+  "titulo": "Progressão funcional de professor em Manaus",
+  "grupo": "Servidor público"
+ },
+ {
+  "slug": "gratificacao-de-curso-militar",
+  "titulo": "Gratificação de curso para militares no Amazonas",
+  "grupo": "Servidor público"
+ },
+ {
+  "slug": "progressao-servidor-saude",
+  "titulo": "Progressão para servidores da saúde em Manaus",
+  "grupo": "Servidor público"
+ },
+ {
+  "slug": "conta-de-luz-alta-corte-de-energia",
+  "titulo": "Conta de luz alta e corte de energia em Manaus",
+  "grupo": "Consumidor"
+ },
+ {
+  "slug": "nome-negativado-indevidamente",
+  "titulo": "Nome negativado indevidamente no SPC ou Serasa em Manaus",
+  "grupo": "Consumidor"
+ },
+ {
+  "slug": "desconto-indevido-banco-emprestimo",
+  "titulo": "Desconto indevido no banco e empréstimo não contratado em Manaus",
+  "grupo": "Consumidor"
+ }
+]
