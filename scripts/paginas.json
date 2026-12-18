@@ -28,5 +28,25 @@
   "slug": "desconto-indevido-banco-emprestimo",
   "titulo": "Desconto indevido no banco e empréstimo não contratado em Manaus",
   "grupo": "Consumidor"
+ },
+ {
+  "slug": "desconto-indevido-inss-aposentadoria",
+  "titulo": "Desconto indevido no INSS e na aposentadoria em Manaus",
+  "grupo": "Consumidor"
+ },
+ {
+  "slug": "processar-amazonas-energia",
+  "titulo": "Como reclamar ou processar a Amazonas Energia",
+  "grupo": "Consumidor"
+ },
+ {
+  "slug": "falta-de-agua-aguas-de-manaus",
+  "titulo": "Falta de água e cobrança da Águas de Manaus",
+  "grupo": "Consumidor"
+ },
+ {
+  "slug": "cobranca-indevida-operadora",
+  "titulo": "Cobrança indevida de operadora de telefone e internet em Manaus",
+  "grupo": "Consumidor"
  }
 ]
